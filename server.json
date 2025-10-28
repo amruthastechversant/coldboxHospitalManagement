@@ -1,0 +1,8 @@
+{
+    "name":"hospitalApp",
+    "web":{
+        "rewrites":{
+            "enable":"true"
+        }
+    }
+}
